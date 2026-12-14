@@ -18,8 +18,8 @@ If your university/work uses it, you can run most designs there too.
 
 ## Quick start (GHDL)
 If you’re new, start here:
-- **docs/getting-started.md**
-- **docs/learning-path.md** (the staircase)
+- [Getting started](docs/getting-started.md)
+- [Learning path](docs/learning-path.md)
 
 1) Install tools
 - Ubuntu/Debian:
@@ -57,7 +57,7 @@ gtkwave wave.vcd
 
 ## Contributing
 PRs are welcome — even small fixes like typos, clearer READMEs, or adding a testbench.
-See **CONTRIBUTING.md**.
+See the [contributing guide](CONTRIBUTING.md).
 
 ## License
-MIT (see **LICENSE**).
+MIT (see [LICENSE](LICENSE)).
